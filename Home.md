@@ -48,6 +48,7 @@ JSON images
 
 LBM images
 ----------
+These need to be unzipped first. Again on UNIX it's a simple matter of `for i in *.zip; do unzip $i; done`. On windows I can't help you.
 
  * http://www.randelshofer.ch/animations/anims_ibm/mark_j_ferrari/CORAL.LBM.zip
  * http://www.randelshofer.ch/animations/anims_ibm/mark_j_ferrari/V01.LBM.zip
